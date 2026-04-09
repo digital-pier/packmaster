@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+
+# Environment and secrets
+.env
+appsettings.Development.json
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# macOS
+.DS_Store
